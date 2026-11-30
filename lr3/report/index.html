@@ -1,0 +1,1424 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr2/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Макогон Никита. K3339</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3-django-django-rest-framework" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Макогон Никита. K3339" class="md-header__button md-logo" aria-label="Веб-программирование. Макогон Никита. K3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Макогон Никита. K3339
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Макогон Никита. K3339" class="md-nav__button md-logo" aria-label="Веб-программирование. Макогон Никита. K3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Макогон Никита. K3339
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-31-django-orm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Практическая работа 3.1 (Django ORM: запросы, фильтрация, агрегация)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Практическая работа 3.1 (Django ORM: запросы, фильтрация, агрегация)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#practice_3_1py" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выполненные задачи (practice_3_1.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-32-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Практическая работа 3.2 (Django REST Framework)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-3-hotel_project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Основная часть ЛР3 — «Администратор гостиницы» (hotel_project)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Основная часть ЛР3 — «Администратор гостиницы» (hotel_project)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-postgresql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Модель базы данных (PostgreSQL)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.1. Модель базы данных (PostgreSQL)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#er-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ER-диаграмма
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ограничения целостности и бизнес-правила
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Ключевые блоки кода
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2. Ключевые блоки кода">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#postgresql-drf-djoser-hotel_projectsettingspy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Подключение PostgreSQL, DRF и Djoser (hotel_project/settings.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1n-m2m-hotelserializerspy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные сериализаторы для связей 1:N и M2M (hotel/serializers.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Описание эндпоинтов API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3. Описание эндпоинтов API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аутентификация (Djoser)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CRUD-операции и действия администратора
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-1n-m2m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные GET-запросы (1:N и M2M)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические запросы и квартальный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-31-django-orm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Практическая работа 3.1 (Django ORM: запросы, фильтрация, агрегация)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Практическая работа 3.1 (Django ORM: запросы, фильтрация, агрегация)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#practice_3_1py" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выполненные задачи (practice_3_1.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-32-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Практическая работа 3.2 (Django REST Framework)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-3-hotel_project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Основная часть ЛР3 — «Администратор гостиницы» (hotel_project)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Основная часть ЛР3 — «Администратор гостиницы» (hotel_project)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-postgresql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Модель базы данных (PostgreSQL)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.1. Модель базы данных (PostgreSQL)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#er-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ER-диаграмма
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ограничения целостности и бизнес-правила
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Ключевые блоки кода
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2. Ключевые блоки кода">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#postgresql-drf-djoser-hotel_projectsettingspy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Подключение PostgreSQL, DRF и Djoser (hotel_project/settings.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1n-m2m-hotelserializerspy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные сериализаторы для связей 1:N и M2M (hotel/serializers.py)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Описание эндпоинтов API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3. Описание эндпоинтов API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аутентификация (Djoser)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CRUD-операции и действия администратора
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-1n-m2m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные GET-запросы (1:N и M2M)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические запросы и квартальный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3-django-django-rest-framework">Лабораторная работа №3. Реализация серверной части приложения средствами Django и Django REST Framework</h1>
+<p><strong>Студент:</strong> Макогон Никита Игоревич<br />
+<strong>Группа:</strong> К3339<br />
+<strong>Вариант:</strong> 1 — «Администратор гостиницы»</p>
+<hr />
+<h2 id="_1">Цель работы</h2>
+<p>Овладеть практическими навыками проектирования реляционных моделей данных в Django ORM, реализации REST API средствами Django REST Framework (DRF), подключения токен-авторизации через Djoser, работы с СУБД PostgreSQL и документирования API в MkDocs.</p>
+<p><strong>Используемый стек:</strong> Python, Django, Django REST Framework, Djoser, PostgreSQL (Docker), MkDocs.</p>
+<hr />
+<h2 id="1-31-django-orm">1. Практическая работа 3.1 (Django ORM: запросы, фильтрация, агрегация)</h2>
+<p>На базе учебного проекта <code>django_project_makogon</code> (<code>project_first_app</code>) доработаны модели: добавлена связь <code>ManyToManyField</code> (<code>CarOwner.cars</code> через промежуточную таблицу <code>Ownership</code>) и заданы параметры <code>related_name</code> (<code>ownerships</code>, <code>licenses</code>, <code>owners</code>) для обратных запросов.</p>
+<h3 id="practice_3_1py">Выполненные задачи (<code>practice_3_1.py</code>)</h3>
+<ol>
+<li><strong>Создание объектов:</strong> созданы 7 автовладельцев (<code>CarOwner</code>, наследуемый от <code>AbstractUser</code>), 6 автомобилей (<code>Car</code>), 7 водительских удостоверений (<code>DriverLicense</code>) и 12 записей владения (<code>Ownership</code>), включая привязку через M2M-метод <code>.add(..., through_defaults=...)</code>.</li>
+<li><strong>Фильтрация с <code>related_name</code>:</strong></li>
+<li>Машины марки <code>Toyota</code>: <code>Car.objects.filter(brand="Toyota")</code> → 3 автомобиля.</li>
+<li>Водители с именем <code>Олег</code>: <code>CarOwner.objects.filter(first_name="Олег")</code> → 2 владельца.</li>
+<li>Удостоверение случайного владельца по его <code>id</code>: <code>DriverLicense.objects.get(owner_id=random_owner_id)</code>.</li>
+<li>Владельцы красных машин: <code>CarOwner.objects.filter(ownerships__car__color="Красный").distinct()</code> → 3 владельца.</li>
+<li>Владельцы с годом начала владения от 2010: <code>CarOwner.objects.filter(ownerships__start_date__year__gte=2010).distinct()</code> → 5 владельцев.</li>
+<li><strong>Агрегация, аннотация и сортировка:</strong></li>
+<li>Самое раннее ВУ: <code>DriverLicense.objects.aggregate(oldest_issue_date=Min("issue_date"))</code> → <code>2003-05-17</code>.</li>
+<li>Самая поздняя дата владения <code>Camry</code>: <code>Ownership.objects.filter(car__model_name="Camry").aggregate(latest_start_date=Max("start_date"))</code> → <code>2023-11-03</code>.</li>
+<li>Количество машин у каждого водителя: <code>CarOwner.objects.annotate(cars_count=Count("cars", distinct=True))</code>.</li>
+<li>Количество машин каждой марки: <code>Car.objects.values("brand").annotate(count=Count("id")).order_by("-count")</code> (<code>Toyota</code>: 3, <code>Mazda</code>: 1, <code>BMW</code>: 1, <code>Audi</code>: 1).</li>
+<li>Сортировка владельцев по дате выдачи ВУ: <code>CarOwner.objects.order_by("licenses__issue_date").distinct()</code>.</li>
+</ol>
+<hr />
+<h2 id="2-32-django-rest-framework">2. Практическая работа 3.2 (Django REST Framework)</h2>
+<p>В отдельном проекте <code>warriors_project</code> (<code>warriors_app</code>) реализованы модели <code>Warrior</code>, <code>Profession</code>, <code>Skill</code>, <code>SkillOfWarrior</code> и эндпоинты на базе <code>APIView</code> и <code>Generic</code>-классов:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Метод</th>
+<th style="text-align: left;">URL</th>
+<th style="text-align: left;">Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/war/skills/</code></td>
+<td style="text-align: left;">Просмотр всех скилов (<code>APIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/war/skills/create/</code></td>
+<td style="text-align: left;">Добавление нового скила (<code>APIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/war/profession/create/</code></td>
+<td style="text-align: left;">Добавление профессии (<code>APIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/war/warriors/professions/</code></td>
+<td style="text-align: left;">Список всех воинов с вложенной профессией (<code>ListAPIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/war/warriors/skills/</code></td>
+<td style="text-align: left;">Список всех воинов с вложенными скилами (<code>ListAPIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/war/warriors/&lt;id&gt;/</code></td>
+<td style="text-align: left;">Полная информация о воине: профессия и скилы (<code>RetrieveAPIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PUT</code> / <code>PATCH</code></td>
+<td style="text-align: left;"><code>/war/warriors/&lt;id&gt;/update/</code></td>
+<td style="text-align: left;">Редактирование воина (<code>RetrieveUpdateAPIView</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DELETE</code></td>
+<td style="text-align: left;"><code>/war/warriors/&lt;id&gt;/delete/</code></td>
+<td style="text-align: left;">Удаление воина по <code>id</code> (<code>RetrieveDestroyAPIView</code>)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-3-hotel_project">3. Основная часть ЛР3 — «Администратор гостиницы» (<code>hotel_project</code>)</h2>
+<h3 id="31-postgresql">3.1. Модель базы данных (PostgreSQL)</h3>
+<p>Схема базы данных нормализована до 3НФ и включает 7 предметных таблиц и стандартную таблицу <code>auth_user</code> для учётных записей администраторов (Djoser).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Таблица (Модель Django)</th>
+<th style="text-align: left;">Назначение</th>
+<th style="text-align: left;">Основные поля и связи</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>room_type</code> (<code>RoomType</code>)</td>
+<td style="text-align: left;">Справочник типов номеров</td>
+<td style="text-align: left;"><code>id</code>, <code>name</code> (unique), <code>capacity</code> (1–3), <code>price_per_day</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>floor</code> (<code>Floor</code>)</td>
+<td style="text-align: left;">Этажи гостиницы</td>
+<td style="text-align: left;"><code>id</code>, <code>number</code> (unique)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>room</code> (<code>Room</code>)</td>
+<td style="text-align: left;">Номерной фонд</td>
+<td style="text-align: left;"><code>id</code>, <code>room_number</code> (unique), <code>phone</code> (unique), <code>floor</code> (FK), <code>room_type</code> (FK)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>client</code> (<code>Client</code>)</td>
+<td style="text-align: left;">Проживающие клиенты</td>
+<td style="text-align: left;"><code>id</code>, <code>passport_number</code> (unique), ФИО, <code>city</code>; M2M <code>rooms</code> через <code>Stay</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>stay</code> (<code>Stay</code>)</td>
+<td style="text-align: left;">История заселений и проживаний</td>
+<td style="text-align: left;"><code>id</code>, <code>client</code> (FK), <code>room</code> (FK), <code>check_in_date</code>, <code>check_out_date</code>, <code>price_per_day</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>staff</code> (<code>Staff</code>)</td>
+<td style="text-align: left;">Служащие гостиницы</td>
+<td style="text-align: left;"><code>id</code>, ФИО, <code>hire_date</code>, <code>dismissal_date</code>, <code>is_active</code>; M2M <code>floors</code> через <code>CleaningSchedule</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>cleaning_schedule</code> (<code>CleaningSchedule</code>)</td>
+<td style="text-align: left;">График уборки по дням недели</td>
+<td style="text-align: left;"><code>id</code>, <code>staff</code> (FK), <code>floor</code> (FK), <code>day_of_week</code> (1–7)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>auth_user</code> (<code>User</code>)</td>
+<td style="text-align: left;">Администраторы системы</td>
+<td style="text-align: left;">Стандартная модель Django для регистрации и токен-авторизации</td>
+</tr>
+</tbody>
+</table>
+<h4 id="er-">ER-диаграмма</h4>
+<div class="highlight"><pre><span></span><code>erDiagram
+    ROOM_TYPE ||--o{ ROOM : "1:N"
+    FLOOR ||--o{ ROOM : "1:N"
+    CLIENT ||--o{ STAY : "1:N"
+    ROOM ||--o{ STAY : "1:N"
+    STAFF ||--o{ CLEANING_SCHEDULE : "1:N"
+    FLOOR ||--o{ CLEANING_SCHEDULE : "1:N"
+</code></pre></div>
+<h4 id="-">Ограничения целостности и бизнес-правила</h4>
+<ul>
+<li><strong>Вместимость номера:</strong> при активном заселении (<code>check_out_date IS NULL</code>) проверяется, что число проживающих в номере не превышает <code>room.room_type.capacity</code>.</li>
+<li><strong>Интервалы проживания:</strong> ограничение <code>CheckConstraint</code> гарантирует <code>check_out_date &gt;= check_in_date</code>. Сериализатор <code>StaySerializer</code> запрещает пересекающиеся проживания одного клиента.</li>
+<li><strong>Фиксация тарифа:</strong> стоимость суток автоматически копируется из <code>RoomType</code> в <code>Stay</code> при заселении, чтобы изменение цен не искажало прошлые квартальные отчёты.</li>
+<li><strong>График уборки:</strong> составные уникальные ограничения <code>(staff_id, day_of_week)</code> и <code>(floor_id, day_of_week)</code> гарантируют, что в один день недели служащий убирает не более одного этажа, а за этажом закреплён один ответственный сотрудник.</li>
+<li><strong>Увольнение служащего:</strong> выполняется мягкое увольнение (<code>is_active = False</code>, фиксируется <code>dismissal_date</code>), а актуальные смены сотрудника удаляются из <code>cleaning_schedule</code>.</li>
+</ul>
+<hr />
+<h3 id="32">3.2. Ключевые блоки кода</h3>
+<h4 id="postgresql-drf-djoser-hotel_projectsettingspy">Подключение PostgreSQL, DRF и Djoser (<code>hotel_project/settings.py</code>)</h4>
+<div class="highlight"><pre><span></span><code><span class="n">DATABASES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"default"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"ENGINE"</span><span class="p">:</span> <span class="s2">"django.db.backends.postgresql"</span><span class="p">,</span>
+        <span class="s2">"NAME"</span><span class="p">:</span> <span class="s2">"hotel_db"</span><span class="p">,</span>
+        <span class="s2">"USER"</span><span class="p">:</span> <span class="s2">"hotel_user"</span><span class="p">,</span>
+        <span class="s2">"PASSWORD"</span><span class="p">:</span> <span class="s2">"hotel_pass"</span><span class="p">,</span>
+        <span class="s2">"HOST"</span><span class="p">:</span> <span class="s2">"127.0.0.1"</span><span class="p">,</span>
+        <span class="s2">"PORT"</span><span class="p">:</span> <span class="s2">"5433"</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+
+<span class="n">REST_FRAMEWORK</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"DEFAULT_AUTHENTICATION_CLASSES"</span><span class="p">:</span> <span class="p">(</span>
+        <span class="s2">"rest_framework.authentication.TokenAuthentication"</span><span class="p">,</span>
+        <span class="s2">"rest_framework.authentication.SessionAuthentication"</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="s2">"DEFAULT_PERMISSION_CLASSES"</span><span class="p">:</span> <span class="p">(</span>
+        <span class="s2">"rest_framework.permissions.IsAuthenticated"</span><span class="p">,</span>
+    <span class="p">),</span>
+<span class="p">}</span>
+</code></pre></div>
+<h4 id="1n-m2m-hotelserializerspy">Вложенные сериализаторы для связей 1:N и M2M (<code>hotel/serializers.py</code>)</h4>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1:N — этаж с вложенным списком номеров</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">FloorWithRoomsSerializer</span><span class="p">(</span><span class="n">serializers</span><span class="o">.</span><span class="n">ModelSerializer</span><span class="p">):</span>
+    <span class="n">rooms</span> <span class="o">=</span> <span class="n">RoomSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="k">class</span><span class="w"> </span><span class="nc">Meta</span><span class="p">:</span>
+        <span class="n">model</span> <span class="o">=</span> <span class="n">Floor</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"number"</span><span class="p">,</span> <span class="s2">"rooms"</span><span class="p">]</span>
+
+
+<span class="c1"># M2M — служащий с вложенным графиком уборки и этажами</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">StaffWithScheduleSerializer</span><span class="p">(</span><span class="n">serializers</span><span class="o">.</span><span class="n">ModelSerializer</span><span class="p">):</span>
+    <span class="n">cleaning_schedules</span> <span class="o">=</span> <span class="n">CleaningScheduleNestedSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="k">class</span><span class="w"> </span><span class="nc">Meta</span><span class="p">:</span>
+        <span class="n">model</span> <span class="o">=</span> <span class="n">Staff</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span>
+            <span class="s2">"id"</span><span class="p">,</span> <span class="s2">"last_name"</span><span class="p">,</span> <span class="s2">"first_name"</span><span class="p">,</span> <span class="s2">"patronymic"</span><span class="p">,</span>
+            <span class="s2">"hire_date"</span><span class="p">,</span> <span class="s2">"dismissal_date"</span><span class="p">,</span> <span class="s2">"is_active"</span><span class="p">,</span> <span class="s2">"cleaning_schedules"</span><span class="p">,</span>
+        <span class="p">]</span>
+</code></pre></div>
+<hr />
+<h3 id="33-api">3.3. Описание эндпоинтов API</h3>
+<p>Все эндпоинты <code>/api/...</code> защищены правами <code>IsAuthenticated</code> и требуют заголовок <code>Authorization: Token &lt;token&gt;</code> (либо активную сессию).</p>
+<h4 id="djoser">Аутентификация (Djoser)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Метод</th>
+<th style="text-align: left;">URL</th>
+<th style="text-align: left;">Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/auth/users/</code></td>
+<td style="text-align: left;">Регистрация нового администратора (<code>username</code>, <code>password</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/auth/token/login/</code></td>
+<td style="text-align: left;">Авторизация и получение токена (<code>auth_token</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/auth/token/logout/</code></td>
+<td style="text-align: left;">Отзыв текущего токена</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/auth/users/me/</code></td>
+<td style="text-align: left;">Получение данных о текущем авторизованном пользователе</td>
+</tr>
+</tbody>
+</table>
+<h4 id="crud-">CRUD-операции и действия администратора</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Метод</th>
+<th style="text-align: left;">URL</th>
+<th style="text-align: left;">Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/room-types/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для типов номеров</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/floors/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для этажей</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/rooms/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для номеров</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/clients/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для клиентов</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/stays/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для проживаний (поселение клиента)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/api/stays/&lt;id&gt;/check-out/</code></td>
+<td style="text-align: left;">Выселение клиента (фиксация <code>check_out_date</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/staff/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">CRUD для служащих (приём на работу)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>POST</code></td>
+<td style="text-align: left;"><code>/api/staff/&lt;id&gt;/dismiss/</code></td>
+<td style="text-align: left;">Увольнение служащего и очистка его графика уборки</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code></td>
+<td style="text-align: left;"><code>/api/schedules/</code> (и <code>/&lt;id&gt;/</code>)</td>
+<td style="text-align: left;">Изменение расписания работы служащих</td>
+</tr>
+</tbody>
+</table>
+<h4 id="get-1n-m2m">Вложенные GET-запросы (1:N и M2M)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Связь</th>
+<th style="text-align: left;">Метод</th>
+<th style="text-align: left;">URL</th>
+<th style="text-align: left;">Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>1:N</code></td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/floors/with-rooms/</code></td>
+<td style="text-align: left;">Список этажей с вложенными номерами</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>1:N</code></td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/room-types/with-rooms/</code></td>
+<td style="text-align: left;">Типы номеров с вложенными номерами</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>M2M</code></td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/clients/with-stays/</code></td>
+<td style="text-align: left;">Клиенты с историей проживаний и номерами</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>M2M</code></td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/staff/with-schedule/</code></td>
+<td style="text-align: left;">Служащие с графиком уборки и этажами</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_2">Аналитические запросы и квартальный отчёт</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">№</th>
+<th style="text-align: left;">Метод</th>
+<th style="text-align: left;">URL и query-параметры</th>
+<th style="text-align: left;">Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/room-clients/?room_number=101&amp;start_date=2026-10-01&amp;end_date=2026-10-31</code></td>
+<td style="text-align: left;">Клиенты, проживавшие в заданном номере в заданный период</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/clients-by-city/?city=Москва</code></td>
+<td style="text-align: left;">Количество и список клиентов из заданного города</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/client-cleaner/?client_id=4&amp;day_of_week=1</code></td>
+<td style="text-align: left;">Служащий, убирающий номер указанного клиента в заданный день недели</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/free-rooms/</code></td>
+<td style="text-align: left;">Количество и список свободных номеров в гостинице</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/same-period-clients/?client_id=1&amp;start_date=2026-10-01&amp;end_date=2026-10-31</code></td>
+<td style="text-align: left;">Клиенты (с указанием города), проживавшие в те же дни, что и заданный клиент</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;"><code>GET</code></td>
+<td style="text-align: left;"><code>/api/analytics/quarterly-report/?quarter=4</code> (опц. <code>&amp;year=2026</code>)</td>
+<td style="text-align: left;">Квартальный отчёт: число клиентов и доход по каждому номеру, количество номеров на этаже, суммарный доход гостиницы</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_3">Вывод</h2>
+<p>В ходе лабораторной работы №3 были выполнены практические задания 3.1 и 3.2, а также спроектирована и реализована серверная часть информационной системы «Администратор гостиницы» на Django, Django REST Framework, Djoser и PostgreSQL. Реализованы все CRUD-операции, вложенные представления для связей <code>1:N</code> и <code>M2M</code>, бизнес-валидация, токен-авторизация, 5 аналитических запросов и автоматический квартальный отчёт.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+    
+  </body>
+</html>
