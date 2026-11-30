@@ -987,9 +987,6 @@
 
 
 <h1 id="no3-django-django-rest-framework">Лабораторная работа №3. Реализация серверной части приложения средствами Django и Django REST Framework</h1>
-<p><strong>Студент:</strong> Макогон Никита Игоревич<br />
-<strong>Группа:</strong> К3339<br />
-<strong>Вариант:</strong> 1 — «Администратор гостиницы»</p>
 <hr />
 <h2 id="_1">Цель работы</h2>
 <p>Овладеть практическими навыками проектирования реляционных моделей данных в Django ORM, реализации REST API средствами Django REST Framework (DRF), подключения токен-авторизации через Djoser, работы с СУБД PostgreSQL и документирования API в MkDocs.</p>
@@ -1000,18 +997,22 @@
 <h3 id="practice_3_1py">Выполненные задачи (<code>practice_3_1.py</code>)</h3>
 <ol>
 <li><strong>Создание объектов:</strong> созданы 7 автовладельцев (<code>CarOwner</code>, наследуемый от <code>AbstractUser</code>), 6 автомобилей (<code>Car</code>), 7 водительских удостоверений (<code>DriverLicense</code>) и 12 записей владения (<code>Ownership</code>), включая привязку через M2M-метод <code>.add(..., through_defaults=...)</code>.</li>
-<li><strong>Фильтрация с <code>related_name</code>:</strong></li>
+<li><strong>Фильтрация с <code>related_name</code>:</strong><ul>
 <li>Машины марки <code>Toyota</code>: <code>Car.objects.filter(brand="Toyota")</code> → 3 автомобиля.</li>
 <li>Водители с именем <code>Олег</code>: <code>CarOwner.objects.filter(first_name="Олег")</code> → 2 владельца.</li>
 <li>Удостоверение случайного владельца по его <code>id</code>: <code>DriverLicense.objects.get(owner_id=random_owner_id)</code>.</li>
 <li>Владельцы красных машин: <code>CarOwner.objects.filter(ownerships__car__color="Красный").distinct()</code> → 3 владельца.</li>
 <li>Владельцы с годом начала владения от 2010: <code>CarOwner.objects.filter(ownerships__start_date__year__gte=2010).distinct()</code> → 5 владельцев.</li>
-<li><strong>Агрегация, аннотация и сортировка:</strong></li>
+</ul>
+</li>
+<li><strong>Агрегация, аннотация и сортировка:</strong><ul>
 <li>Самое раннее ВУ: <code>DriverLicense.objects.aggregate(oldest_issue_date=Min("issue_date"))</code> → <code>2003-05-17</code>.</li>
 <li>Самая поздняя дата владения <code>Camry</code>: <code>Ownership.objects.filter(car__model_name="Camry").aggregate(latest_start_date=Max("start_date"))</code> → <code>2023-11-03</code>.</li>
 <li>Количество машин у каждого водителя: <code>CarOwner.objects.annotate(cars_count=Count("cars", distinct=True))</code>.</li>
 <li>Количество машин каждой марки: <code>Car.objects.values("brand").annotate(count=Count("id")).order_by("-count")</code> (<code>Toyota</code>: 3, <code>Mazda</code>: 1, <code>BMW</code>: 1, <code>Audi</code>: 1).</li>
 <li>Сортировка владельцев по дате выдачи ВУ: <code>CarOwner.objects.order_by("licenses__issue_date").distinct()</code>.</li>
+</ul>
+</li>
 </ol>
 <hr />
 <h2 id="2-32-django-rest-framework">2. Практическая работа 3.2 (Django REST Framework)</h2>
@@ -1070,6 +1071,7 @@
 <hr />
 <h2 id="3-3-hotel_project">3. Основная часть ЛР3 — «Администратор гостиницы» (<code>hotel_project</code>)</h2>
 <h3 id="31-postgresql">3.1. Модель базы данных (PostgreSQL)</h3>
+<p><img alt="Схема базы данных гостиницы" src="../DB_lab3_admin.png" /></p>
 <p>Схема базы данных нормализована до 3НФ и включает 7 предметных таблиц и стандартную таблицу <code>auth_user</code> для учётных записей администраторов (Djoser).</p>
 <table>
 <thead>
