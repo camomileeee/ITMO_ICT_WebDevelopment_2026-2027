@@ -1071,7 +1071,7 @@
 <hr />
 <h2 id="3-3-hotel_project">3. Основная часть ЛР3 — «Администратор гостиницы» (<code>hotel_project</code>)</h2>
 <h3 id="31-postgresql">3.1. Модель базы данных (PostgreSQL)</h3>
-<p><img alt="Схема базы данных гостиницы" src="../DB_lab3_admin.png" /></p>
+<p><img alt="Схема базы данных гостиницы" src="../DB_lab3_admin_v2.png" /></p>
 <p>Схема базы данных нормализована до 3НФ и включает 7 предметных таблиц и стандартную таблицу <code>auth_user</code> для учётных записей администраторов (Djoser).</p>
 <table>
 <thead>
@@ -1100,12 +1100,12 @@
 <tr>
 <td style="text-align: left;"><code>client</code> (<code>Client</code>)</td>
 <td style="text-align: left;">Проживающие клиенты</td>
-<td style="text-align: left;"><code>id</code>, <code>passport_number</code> (unique), ФИО, <code>city</code>; M2M <code>rooms</code> через <code>Stay</code></td>
+<td style="text-align: left;"><code>id</code>, <code>passport_number</code> (unique), ФИО, <code>residence</code>; M2M <code>rooms</code> через <code>Stay</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>stay</code> (<code>Stay</code>)</td>
 <td style="text-align: left;">История заселений и проживаний</td>
-<td style="text-align: left;"><code>id</code>, <code>client</code> (FK), <code>room</code> (FK), <code>check_in_date</code>, <code>check_out_date</code>, <code>price_per_day</code></td>
+<td style="text-align: left;"><code>id</code>, <code>client</code> (FK), <code>room</code> (FK), <code>arrival_city</code>, <code>check_in_date</code>, <code>check_out_date</code>, <code>price_per_day</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>staff</code> (<code>Staff</code>)</td>
@@ -1354,7 +1354,7 @@
 <td style="text-align: left;">5</td>
 <td style="text-align: left;"><code>GET</code></td>
 <td style="text-align: left;"><code>/api/analytics/same-period-clients/?client_id=1&amp;start_date=2026-10-01&amp;end_date=2026-10-31</code></td>
-<td style="text-align: left;">Клиенты (с указанием города), проживавшие в те же дни, что и заданный клиент</td>
+<td style="text-align: left;">Клиенты (с указанием места жительства), проживавшие в те же дни, что и заданный клиент</td>
 </tr>
 <tr>
 <td style="text-align: left;">6</td>
